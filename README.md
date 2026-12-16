@@ -88,7 +88,7 @@ DediRock的促销款价格和库存随活动周期变动较快，以下为近期
 
 相比之下，不少热门美西节点虽胜在白天和平峰期延迟低（约150ms–160ms），但晚高峰跨太平洋主干出口拥挤时丢包率容易阶段性飙升；纽约节点虽延迟多出几十毫秒，却凭借更低的晚高峰丢包成了非常稳妥的错峰补充选择。
 
-> 查看完整图文分析与探针实拍记录：[DediRock纽约VPS连续在线29天实测与双机房选购指南](https://www.google.com/search?q=https%3A%2F%2Fbijidao.org%2Fdedirock-la-vs-ny-buying-guide.html)
+> 查看完整图文分析与探针实拍记录：[DediRock纽约VPS连续在线29天实测与双机房选购指南](https://bijidao.org/dedirock-la-vs-ny-buying-guide.html)
 
 ## 五、DediRock、CloudCone与RackNerd横向对比
 

@@ -117,7 +117,7 @@ DediRock的促销款价格和库存随活动周期变动较快，以下为近期
 
 1. **查实时库存挑套餐**：先打开[笔记岛DediRock实时库存监控页](https://bijidao.org/dedirock-stock.html)确认有货型号，根据用途选洛杉矶或纽约机房。
 
-2. **注册下单与支付宝付款**：跟着[DediRock新手购买教程（图文步骤）](https://www.google.com/search?q=https%3A%2F%2Fbijidao.org%2Fstart-buy-dedirock-vps.html)完成账号注册、账单填写与支付宝结算。
+2. **注册下单与支付宝付款**：跟着[DediRock新手购买教程（图文步骤）](https://bijidao.org/start-buy-dedirock-vps.html)完成账号注册、账单填写与支付宝结算。
 
 3. **安装可视化建站面板**：拿到服务器IP与root密码后，对照[VPS安装aaPanel面板保姆级教程](https://bijidao.org/vps-install-aapanel.html)部署LNMP环境，几分钟就能上线个人博客或外贸独立站。
 

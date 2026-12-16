@@ -1,6 +1,6 @@
 # DediRock VPS全面评测与实时库存指南：洛杉矶与纽约双机房对比、实测数据及选购教程
 
-**快捷直达**：[DediRock实时库存监控](https://bijidao.org/dedirock-stock.html) · [笔记岛主站（bijidao.org）](https://bijidao.org/) · [CloudCone中文网（cloudcone.cc）](https://cloudcone.cc/) · [支付宝新手购买教程](https://www.google.com/search?q=https%3A%2F%2Fbijidao.org%2Fstart-buy-dedirock-vps.html)
+**快捷直达**：[DediRock实时库存监控](https://bijidao.org/dedirock-stock.html) · [笔记岛主站（bijidao.org）](https://bijidao.org/) · [CloudCone中文网（cloudcone.cc）](https://cloudcone.cc/) · [支付宝新手购买教程]([https://www.google.com/search?q=https%3A%2F%2Fbijidao.org%2Fstart-buy-dedirock-vps.html](https://bijidao.org/start-buy-dedirock-vps.html))
 
 本仓库由[**笔记岛（bijidao.org）**](https://bijidao.org/)持续整理维护，专注汇总美国高性价比主机商**DediRock**的机房架构、在售年付促销套餐、洛杉矶（LA）与纽约（NY）双机房实测表现、支付宝购买教程以及与[**CloudCone中文网（cloudcone.cc）**](https://cloudcone.cc/)热门美西机型的横向对比，帮助个人站长、外贸独立站用户和Linux新手快速选对不踩坑。
 

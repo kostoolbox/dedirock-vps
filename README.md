@@ -1,4 +1,4 @@
-# DediRock VPS全面评测与实时库存指南（2026–2027）：洛杉矶与纽约双机房对比、实测数据及选购教程
+# DediRock VPS全面评测与实时库存指南：洛杉矶与纽约双机房对比、实测数据及选购教程
 
 **快捷直达**：[DediRock实时库存监控](https://bijidao.org/dedirock-stock.html) · [笔记岛主站（bijidao.org）](https://bijidao.org/) · [CloudCone中文网（cloudcone.cc）](https://cloudcone.cc/) · [支付宝新手购买教程](https://www.google.com/search?q=https%3A%2F%2Fbijidao.org%2Fstart-buy-dedirock-vps.html)
 
